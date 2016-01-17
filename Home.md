@@ -17,6 +17,7 @@ just call static rx-based method:
 
 #Connect to selected device
 `blueDuff.connectToDevice(device, new BlueInterfaces.OnConnectedCallback() {
+
             @Override
             public void onConnected() {
                   //switch view / send first bunch of data
