@@ -17,16 +17,27 @@ just call static rx-based method:
 
 #Connect to selected device
 `blueDuff.connectToDevice(device, new BlueInterfaces.OnConnectedCallback() {`
+            
             `@Override`
+            
             `public void onConnected() {`
-                 `//switch view / send first bunch of data`
+                  
+                  `//switch view / send first bunch of data`
+                  
                   `//you may need to use runOnUiThread(...)`
+            
             `}`
+
         `}, new BlueInterfaces.DataReceivedCallback() {`
+
             `@Override`
+
             `public void onDataReceived(byte[] bytes) {`
+
                 `//do something with received data`
+
             `}`
+
         `});`
 #obtain a BluetoothSocket
 `blueDuff.initComm(device, flag).subscribe(...);`
