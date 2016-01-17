@@ -1,6 +1,12 @@
 Welcome to the BlueDuff wiki! 
 
 How to use this library?
+#Setup
+Put into your manifest 
+
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+
 
 # create instance
 `BlueDuff blueDuff = new BlueDuff();
