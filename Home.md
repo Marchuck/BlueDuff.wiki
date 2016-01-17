@@ -29,12 +29,13 @@ just call static rx-based method:
             }
         });`
 #obtain a BluetoothSocket
-blueDuff.initComm(device, isConnectionShouldBeSecure).subscribe(...);
+`blueDuff.initComm(device, flag).subscribe(...);`
 
+Flag indicates if connection should be secure (true) or insecure (false)
 #send data
 
 After obtaining connection we can send data to device
 Call this on the same reference as you called connectToDevice() / connectToFirstDevice()
 
-blueDuff.writeData("HELLO WORLD".getBytes());
+`blueDuff.writeData("HELLO WORLD".getBytes());`
 
